@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.minecrafan928.tacticalmobs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CreeperEntityMixin",
+    "MobEntityMixin",
+    "HostileEntityMixin"
+  ],
+  "client": [
+    "SpiderRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
